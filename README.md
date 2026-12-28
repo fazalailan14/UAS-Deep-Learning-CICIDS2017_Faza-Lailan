@@ -1,5 +1,5 @@
 ## Perbandingan Model Deep Learning untuk Deteksi Intrusi Jaringan Menggunakan CIC-IDS2017# Perbandingan Model Deep Learning untuk Deteksi Intrusi Jaringan Menggunakan CIC-IDS2017
-
+ 
 ## Deskripsi Penelitian
 Repository ini merupakan dokumentasi penelitian UAS Deep Learning yang membandingkan empat arsitektur deep learning untuk mendeteksi intrusi jaringan (Intrusion Detection System/IDS).
 
